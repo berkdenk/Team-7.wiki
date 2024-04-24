@@ -1,4 +1,3 @@
-Django Weather Application Use Cases
 
 Welcome to the Wiki page for the Django Weather Application Use Cases. This section provides detailed descriptions of the various use cases supported by our weather application.
 Use Cases:
